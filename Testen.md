@@ -1,0 +1,1 @@
+Het moment dat wij de website live hebben gezet hebben we nog wat extra testen gedaan wat betreft responsiveness en andere basic dingen waar niet heel veel uit kwam omdat wij het best goed hadden gedaan. Die vrijdag hebben wij feedback gekregen van andere klasgenoten en tweede jaars die issues hebben ingeschoten wat betreft inhoud en functies in de website.
